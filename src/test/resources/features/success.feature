@@ -1,7 +1,7 @@
 Feature: success
 
-  @success
-  Scenario: success
+  @9qfhCfsMfAn3
+  Scenario: 2zbwvHB643FM
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -13,8 +13,8 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @success01
-  Scenario: success01
+  @YTzqhSRYwE5B
+  Scenario: m5vYuvqTYAwc
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -26,8 +26,8 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @success02
-  Scenario: success02
+  @VJaBTw2yemkr
+  Scenario: RCfeXwx9n7wg
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -39,8 +39,8 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @success03
-  Scenario: success03
+  @tHkUq4MHpq2c
+  Scenario: QASHgetLS9bG
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -52,8 +52,8 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @success04
-  Scenario: success04
+  @nr2ASFMJ3LNB
+  Scenario: edb8WQzrZJXf
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -65,8 +65,8 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @success05
-  Scenario: success05
+  @54Mnuyat9AEy
+  Scenario: KRDdXucAvAAS
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -78,7 +78,7 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  Scenario: success05
+  Scenario: 3QBmWKLUeFqk
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -91,7 +91,7 @@ Feature: success
     Then Wait 2 seconds
 
 
-  Scenario: Get post with no tag
+  Scenario: 6wQH4ebeLXXj
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -103,7 +103,7 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @getPostWithNoName
+  @Gqn2PbXNfUe6
   Scenario:
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
@@ -116,8 +116,8 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  @getPostWithNameAndTag
-  Scenario: Get Post With Name And Tag
+  @9z5AtQnhsuEZ
+  Scenario: njxHrZcctknT
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
@@ -129,7 +129,7 @@ Feature: success
     Then Click to element "closebutton"
     Then Wait 2 seconds
 
-  Scenario: @getPostWithTagOnName
+  Scenario: @yt5fzQm6L7SX
     Given Go to "https://www.amazon.com.tr/"
     Then Wait 2 seconds
     Then Click to element "random"
